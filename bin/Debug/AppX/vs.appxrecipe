@@ -1,0 +1,97 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Machine>BOOK-IS2U1SB</Machine>
+    <WindowsUser>Andrea Dazzi</WindowsUser>
+    <TargetPlatformIdentifier>Windows</TargetPlatformIdentifier>
+    <TargetOsVersion>6.3</TargetOsVersion>
+    <TargetOsDescription>Windows 8.1</TargetOsDescription>
+    <SolutionConfiguration>Debug|AnyCPU</SolutionConfiguration>
+    <PackageArchitecture>neutral</PackageArchitecture>
+    <PackageIdentityName>winstore</PackageIdentityName>
+    <PackageIdentityPublisher>CN=OctoStore Research</PackageIdentityPublisher>
+    <IntermediateOutputPath>C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\obj\Debug\</IntermediateOutputPath>
+    <RemoteDeploymentType>
+    </RemoteDeploymentType>
+    <PackageRegistrationPath>
+    </PackageRegistrationPath>
+    <RemoveNonLayoutFiles>true</RemoveNonLayoutFiles>
+    <RegisteredManifestChecksum>7F3D7E6F0C02AB57D0485AB1DDC10D33C245970AD645C7E11524906233E9B12D</RegisteredManifestChecksum>
+  </PropertyGroup>
+  <ItemGroup>
+    <AppXManifest Include="C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\bin\Debug\AppxManifest.xml">
+      <PackagePath>AppxManifest.xml</PackagePath>
+      <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
+      <Modified>2026-08-02T20:01:45.935</Modified>
+    </AppXManifest>
+  </ItemGroup>
+  <ItemGroup>
+    <AppxPackagedFile Include="C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\bin\Debug\_OCTOSTORE-MODERN.exe">
+      <PackagePath>_OCTOSTORE-MODERN.exe</PackagePath>
+      <Modified>2026-08-02T19:57:18.199</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\bin\Debug\Newtonsoft.Json.dll">
+      <PackagePath>Newtonsoft.Json.dll</PackagePath>
+      <Modified>2015-01-12T03:54:54.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\Assets\TopBarLogo.png">
+      <PackagePath>Assets\TopBarLogo.png</PackagePath>
+      <Modified>2026-06-02T08:25:39.122</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\Assets\Logo.scale-100.png">
+      <PackagePath>Assets\Logo.scale-100.png</PackagePath>
+      <Modified>2026-03-29T08:56:44.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\Assets\SmallLogo.scale-100.png">
+      <PackagePath>Assets\SmallLogo.scale-100.png</PackagePath>
+      <Modified>2026-03-29T13:38:01.113</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\Assets\SplashScreen.scale-100.png">
+      <PackagePath>Assets\SplashScreen.scale-100.png</PackagePath>
+      <Modified>2026-04-07T18:42:17.072</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\Assets\Square310x310Logo.scale-100.png">
+      <PackagePath>Assets\Square310x310Logo.scale-100.png</PackagePath>
+      <Modified>2026-03-29T08:57:43.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\Assets\Square70x70Logo.scale-100.png">
+      <PackagePath>Assets\Square70x70Logo.scale-100.png</PackagePath>
+      <Modified>2026-03-29T08:59:54.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\Assets\Store.png">
+      <PackagePath>Assets\Store.png</PackagePath>
+      <Modified>2026-06-02T08:16:40.591</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\Assets\StoreLogo.scale-100.png">
+      <PackagePath>Assets\StoreLogo.scale-100.png</PackagePath>
+      <Modified>2026-03-29T08:55:16.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\Assets\Wide310x150Logo.scale-100.png">
+      <PackagePath>Assets\Wide310x150Logo.scale-100.png</PackagePath>
+      <Modified>2026-03-29T09:02:31.000</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\bin\Debug\_OCTOSTORE-MODERN.xr.xml">
+      <PackagePath>_OCTOSTORE-MODERN.xr.xml</PackagePath>
+      <Modified>2026-06-02T11:02:17.611</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\bin\Debug\App.xbf">
+      <PackagePath>App.xbf</PackagePath>
+      <Modified>2026-06-02T08:24:39.034</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\bin\Debug\MainPage.xbf">
+      <PackagePath>MainPage.xbf</PackagePath>
+      <Modified>2026-06-02T11:02:17.710</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\bin\Debug\PDP.xbf">
+      <PackagePath>PDP.xbf</PackagePath>
+      <Modified>2026-06-02T11:02:17.709</Modified>
+    </AppxPackagedFile>
+    <AppxPackagedFile Include="C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\bin\Debug\resources.pri">
+      <PackagePath>resources.pri</PackagePath>
+      <ReRegisterAppIfChanged>true</ReRegisterAppIfChanged>
+      <Modified>2026-08-02T20:01:45.319</Modified>
+    </AppxPackagedFile>
+  </ItemGroup>
+  <ItemGroup>
+  </ItemGroup>
+</Project>

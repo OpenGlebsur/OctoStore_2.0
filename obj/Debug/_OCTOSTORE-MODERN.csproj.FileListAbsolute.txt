@@ -1,0 +1,79 @@
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\bin\Debug\App.xbf
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\bin\Debug\MainPage.xbf
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\bin\Debug\_OCTOSTORE-MODERN.xr.xml
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\bin\Debug\_OCTOSTORE-MODERN.exe
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\bin\Debug\_OCTOSTORE-MODERN.pdb
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\bin\Debug\resources.pri
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\bin\Debug\AppxManifest.xml
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\bin\Debug\_OCTOSTORE-MODERN.build.appxrecipe
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\bin\Debug\Newtonsoft.Json.dll
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\bin\Debug\Newtonsoft.Json.xml
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\obj\Debug\_OCTOSTORE-MODERN.csprojResolveAssemblyReference.cache
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\obj\Debug\App.g.i.cs
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\obj\Debug\App.g.cs
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\obj\Debug\MainPage.g.i.cs
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\obj\Debug\MainPage.g.cs
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\obj\Debug\XamlTypeInfo.g.cs
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\obj\Debug\App.xaml
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\obj\Debug\App.xbf
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\obj\Debug\XamlSaveStateFile.xml
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\obj\Debug\MainPage.xaml
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\obj\Debug\MainPage.xbf
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\obj\Debug\_OCTOSTORE-MODERN.exe
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\obj\Debug\_OCTOSTORE-MODERN.pdb
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\obj\Debug\_OCTOSTORE-MODERN.csproj.GenerateResource.Cache
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\obj\Debug\priconfig.xml
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\obj\Debug\priconfig.xml.intermediate
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\obj\Debug\layout.resfiles
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\obj\Debug\layout.resfiles.intermediate
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\obj\Debug\resources.resfiles
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\obj\Debug\resources.resfiles.intermediate
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\obj\Debug\pri.resfiles
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\obj\Debug\pri.resfiles.intermediate
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\obj\Debug\qualifiers.txt
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\obj\Debug\qualifiers.txt.intermediate
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\obj\Debug\MultipleQualifiersPerDimensionFound.txt
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\obj\Debug\ProjectArchitectures.txt
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\obj\Debug\PDP.g.i.cs
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\obj\Debug\PDP.g.cs
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\obj\Debug\PDP.xaml
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\obj\Debug\PDP.xbf
+C:\Users\somet\Documents\OctoStoreModern\_OCTOSTORE-MODERN\bin\Debug\PDP.xbf
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\bin\Debug\App.xbf
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\bin\Debug\MainPage.xbf
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\bin\Debug\PDP.xbf
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\bin\Debug\_OCTOSTORE-MODERN.xr.xml
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\bin\Debug\_OCTOSTORE-MODERN.exe
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\bin\Debug\_OCTOSTORE-MODERN.pdb
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\obj\Debug\App.g.i.cs
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\obj\Debug\App.g.cs
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\obj\Debug\MainPage.g.i.cs
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\obj\Debug\MainPage.g.cs
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\obj\Debug\PDP.g.i.cs
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\obj\Debug\PDP.g.cs
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\obj\Debug\XamlTypeInfo.g.cs
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\obj\Debug\App.xaml
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\obj\Debug\MainPage.xaml
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\obj\Debug\App.xbf
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\obj\Debug\MainPage.xbf
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\obj\Debug\XamlSaveStateFile.xml
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\obj\Debug\PDP.xaml
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\obj\Debug\PDP.xbf
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\obj\Debug\_OCTOSTORE-MODERN.exe
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\obj\Debug\_OCTOSTORE-MODERN.pdb
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\bin\Debug\resources.pri
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\bin\Debug\AppxManifest.xml
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\bin\Debug\_OCTOSTORE-MODERN.build.appxrecipe
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\obj\Debug\_OCTOSTORE-MODERN.csproj.GenerateResource.Cache
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\obj\Debug\priconfig.xml
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\obj\Debug\priconfig.xml.intermediate
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\obj\Debug\layout.resfiles
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\obj\Debug\layout.resfiles.intermediate
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\obj\Debug\resources.resfiles
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\obj\Debug\resources.resfiles.intermediate
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\obj\Debug\pri.resfiles
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\obj\Debug\pri.resfiles.intermediate
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\obj\Debug\qualifiers.txt
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\obj\Debug\qualifiers.txt.intermediate
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\obj\Debug\MultipleQualifiersPerDimensionFound.txt
+C:\Users\Andrea Dazzi\Desktop\_OCTOSTORE-MODERN\obj\Debug\ProjectArchitectures.txt
