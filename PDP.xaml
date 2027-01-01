@@ -16,88 +16,135 @@
         <Grid Background="#8b0000" Grid.Row="0">
             <StackPanel Orientation="Horizontal" Margin="25,0,25,0">
                 <StackPanel Orientation="Horizontal">
-                    <Image Source="/Assets/TopBarLogo.png" Width="35" Height="35" Margin="0,0,0,0"/>
-                    <TextBlock Text="Home" TextWrapping="Wrap" VerticalAlignment="Center" Margin="7,3,0,0" FontSize="16" FontWeight="SemiLight"/>
+                    <Image Source="/Assets/TopBarLogo.png" Width="35" Height="35"/>
+                    <TextBlock Text="Home" VerticalAlignment="Center" Margin="7,3,0,0"
+                               FontSize="16" FontWeight="SemiLight" Tag="Home" Tapped="Nav_Tapped"/>
                 </StackPanel>
                 <StackPanel Orientation="Horizontal" Margin="100,0,0,0">
-                    <TextBlock Text="Top charts" Margin="0,3,0,0" VerticalAlignment="Center" FontWeight="SemiLight" FontSize="16"/>
-                    <TextBlock Text="Categories" Margin="60,3,0,0" VerticalAlignment="Center" FontWeight="SemiLight" FontSize="16"/>
-                    <TextBlock Text="Collections" Margin="60,3,0,0" VerticalAlignment="Center" FontWeight="SemiLight" FontSize="16"/>
-                    <TextBlock Text="Account" Margin="60,3,0,0" VerticalAlignment="Center" FontWeight="SemiLight" FontSize="16"/>
+                    <TextBlock Text="Top charts" Margin="0,3,0,0" VerticalAlignment="Center"
+                               FontWeight="SemiLight" FontSize="16" Tag="TopCharts" Tapped="Nav_Tapped"/>
+                    <TextBlock Text="Categories" Margin="60,3,0,0" VerticalAlignment="Center"
+                               FontWeight="SemiLight" FontSize="16" Tag="Categories" Tapped="Nav_Tapped"/>
+                    <TextBlock Text="Collections" Margin="60,3,0,0" VerticalAlignment="Center"
+                               FontWeight="SemiLight" FontSize="16" Tag="Collections" Tapped="Nav_Tapped"/>
+                    <TextBlock Text="Account" Margin="60,3,0,0" VerticalAlignment="Center"
+                               FontWeight="SemiLight" FontSize="16" Tag="Account" Tapped="Nav_Tapped"/>
                 </StackPanel>
             </StackPanel>
-            <SearchBox HorizontalAlignment="Right" Margin="0,0,25,0" Height="30" FocusOnKeyboardInput="False" Foreground="#8b0000" BorderBrush="Transparent" Background="White" PlaceholderText="Search for apps" Width="300"/>
         </Grid>
 
         <Grid Grid.Row="1">
             <Grid.Background>
                 <ImageBrush ImageSource="/Assets/Store.png" Stretch="UniformToFill"/>
             </Grid.Background>
-            <Hub>
-                <Hub.Header>
-                    <StackPanel Orientation="Horizontal" Margin="35,-35,0,0">
-                        <Button Click="Back_Click" Style="{StaticResource NavigationBackButtonSmallStyle}" Margin="-45,-3,0,0" VerticalAlignment="Center" RequestedTheme="Light"/>
-                        <TextBlock Text="Viber - Free Phone Calls &amp; Text" Foreground="Black" FontWeight="Light" FontSize="36" Margin="0,0,0,0"/>
-                    </StackPanel>
-                </Hub.Header>
 
-                <HubSection Margin="35,-10,0,0">
-                    <DataTemplate>
-                        <StackPanel Orientation="Vertical">
-                            <Button Content="Install" Margin="-2,0,0,20" RequestedTheme="Light" IsEnabled="True" Width="100" Height="40" Background="#8b0000" BorderBrush="Transparent" Foreground="White"/>
+            <Grid Margin="35,15,35,20">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+                <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,15">
+                    <Button Click="Back_Click"
+                            Style="{StaticResource NavigationBackButtonSmallStyle}"
+                            RequestedTheme="Light"/>
+                    <TextBlock Text="{Binding Name}"
+                               Foreground="Black"
+                               FontWeight="Light"
+                               FontSize="36"
+                               TextTrimming="CharacterEllipsis"
+                               MaxWidth="800"
+                               Margin="10,0,0,0"/>
+                </StackPanel>
+
+                <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="420"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+
+                        <StackPanel Grid.Column="0" Margin="0,0,20,0">
+                            <Border Background="#8b0000"
+                                    Height="180"
+                                    Width="180"
+                                    HorizontalAlignment="Left"
+                                    Margin="0,0,0,15">
+                                <Image Source="{Binding IconUrl}" Stretch="UniformToFill"/>
+                            </Border>
+
+                            <Button x:Name="InstallButton"
+                                    Content="Install"
+                                    Click="Install_Click"
+                                    Width="120"
+                                    Height="40"
+                                    Background="#8b0000"
+                                    BorderBrush="Transparent"
+                                    Foreground="White"
+                                    HorizontalAlignment="Left"
+                                    Margin="0,0,0,10"/>
+
+                            <ProgressBar x:Name="ProgressBar"
+                                         Height="4"
+                                         Maximum="100"
+                                         Visibility="Collapsed"
+                                         Width="300"
+                                         HorizontalAlignment="Left"
+                                         Margin="0,0,0,8"/>
+
+                            <TextBlock x:Name="StatusText"
+                                       Foreground="Gray"
+                                       FontSize="13"
+                                       TextWrapping="Wrap"
+                                       Margin="0,0,0,15"/>
 
                             <StackPanel Orientation="Horizontal" Margin="0,0,0,20">
-                                <TextBlock Text="Free" Foreground="Black" FontSize="28" FontWeight="Light"/>
-                                <TextBlock Text="Not rated yet" Foreground="Gray" FontSize="16" VerticalAlignment="Center" Margin="20,5,0,0" FontWeight="SemiLight"/>
+                                <TextBlock Text="Free"
+                                           Foreground="Black"
+                                           FontSize="28"
+                                           FontWeight="Light"/>
+                                <TextBlock Text="{Binding Version}"
+                                           Foreground="Gray"
+                                           FontSize="16"
+                                           VerticalAlignment="Center"
+                                           Margin="20,5,0,0"
+                                           FontWeight="SemiLight"/>
                             </StackPanel>
 
-                            <TextBlock Text="When you install an app, you agree to the Terms of Use and any additional terms." Foreground="Gray" TextWrapping="Wrap" FontSize="15" Width="375" Margin="0,0,0,25"/>
-                            
-                            <TextBlock Text="This app has permission to use some features of your PC that might your privacy." Foreground="Gray" TextWrapping="Wrap" FontSize="15" Width="370" HorizontalAlignment="Left" Margin="0,0,0,25"/>
+                            <TextBlock Text="Description"
+                                       Foreground="Black"
+                                       FontSize="20"
+                                       FontWeight="SemiLight"
+                                       Margin="0,0,0,5"/>
 
-                            <TextBlock Text="Description" Foreground="Black" TextWrapping="Wrap" FontSize="20" FontWeight="SemiLight" Width="370" HorizontalAlignment="Left" Margin="0,0,0,5"/>
-                            <TextBlock Text="With Viber, everyone in the world can connect, freely. More than 500 million Viber users text, call, and send photo and video messages worldwide over Wifi or 3G..." Foreground="Gray" FontWeight="SemiLight" TextWrapping="Wrap" FontSize="20" Width="370" HorizontalAlignment="Left" Margin="0,0,0,0"/>
+                            <TextBlock Text="{Binding Description}"
+                                       Foreground="Gray"
+                                       TextWrapping="Wrap"
+                                       FontSize="16"/>
                         </StackPanel>
-                    </DataTemplate>
-                </HubSection>
 
-                <HubSection Margin="0,-10,0,0">
-                    <DataTemplate>
-                        <Grid>
-                            <Grid.ColumnDefinitions>
-                                <ColumnDefinition Width="100"/>
-                                <ColumnDefinition Width="20"/>
-                                <ColumnDefinition Width="*"/>
-                            </Grid.ColumnDefinitions>
+                        <StackPanel Grid.Column="1">
+                            <TextBlock Text="Details"
+                                       Foreground="Black"
+                                       FontSize="20"
+                                       FontWeight="SemiLight"
+                                       Margin="0,0,0,15"/>
 
-                            <StackPanel Grid.Column="0">
-                                <Image Stretch="UniformToFill" Source="https://store-images.s-microsoft.com/image/apps.14088.9007199266244728.532e06d5-5c38-475f-966a-94b709054032.5caebff1-ad42-4777-8fec-a50815995c58" Margin="0,0,0,10" Width="100" Height="Auto"/>
-                                <Image Stretch="UniformToFill" Source="https://store-images.s-microsoft.com/image/apps.49857.9007199266244728.dd76b02b-b511-4e1c-8d61-27f68461ae74.4a6f9a0b-2f73-46d9-b049-83964973adc7" Margin="0,0,0,10" Width="100" Height="Auto"/>
-                                <Image Stretch="UniformToFill" Source="https://store-images.s-microsoft.com/image/apps.17803.9007199266244728.020b148c-def5-4332-81bd-cf50df83aa06.2b79a92e-15e9-49d1-99b7-a29cbbd6fe2b" Margin="0,0,0,10" Width="100" Height="Auto"/>
-                                <Image Stretch="UniformToFill" Source="https://store-images.s-microsoft.com/image/apps.26362.9007199266244728.6add4f51-4464-40b9-85ad-a473a6726612.dab986b1-e4cd-4162-8757-8c21270bf612" Margin="0,0,0,10" Width="100" Height="Auto"/>
-                                <Image Stretch="UniformToFill" Source="https://store-images.s-microsoft.com/image/apps.16319.9007199266244728.4a6f3a68-d07b-41c1-ae5e-a5a64c89e2ff.2093fde7-2354-43a6-8be4-06ae32f1470c" Margin="0,0,0,0" Width="100" Height="Auto"/>
-                            </StackPanel>
+                            <TextBlock Text="Published by" Foreground="Gray" FontSize="13"/>
+                            <TextBlock Text="{Binding Publisher}" Foreground="Black"
+                                       FontSize="15" TextWrapping="Wrap" Margin="0,0,0,15"/>
 
-                            <StackPanel Grid.Column="2" Orientation="Vertical">
-                                <Image Source="https://store-images.s-microsoft.com/image/apps.14088.9007199266244728.532e06d5-5c38-475f-966a-94b709054032.5caebff1-ad42-4777-8fec-a50815995c58" Height="400" HorizontalAlignment="Left"/>
-                                <Rectangle Fill="#8b0000" Height="45" Margin="0,0,0,30"/>
+                            <TextBlock Text="Version" Foreground="Gray" FontSize="13"/>
+                            <TextBlock Text="{Binding Version}" Foreground="Black"
+                                       FontSize="15" Margin="0,0,0,15"/>
 
-                                <StackPanel Orientation="Horizontal">
-                                    <StackPanel Orientation="Vertical" Margin="0,0,50,0">
-                                        <TextBlock Text="Published by VIBER MEDIA S.à r.l." Foreground="Black" FontSize="15" Margin="0,0,0,5"/>
-                                        <TextBlock Text="Copyright © 2017, VIBER MEDIA S.à r.l." Foreground="Black" FontSize="15"/>
-                                    </StackPanel>
-                                    <StackPanel Orientation="Vertical" Margin="0,0,0,0">
-                                        <TextBlock Text="Category: Social" Foreground="Black" FontSize="15" Margin="0,0,0,5"/>
-                                        <TextBlock Text="Approximate size 3.28 MB" Foreground="Black" FontSize="15"/>
-                                    </StackPanel>
-                                </StackPanel>
-
-                            </StackPanel>
-                        </Grid>
-                    </DataTemplate>
-                </HubSection>
-            </Hub>
+                            <TextBlock Text="Download URL" Foreground="Gray" FontSize="13"/>
+                            <TextBlock Text="{Binding DownloadUrl}" Foreground="Black"
+                                       FontSize="12" TextWrapping="Wrap"/>
+                        </StackPanel>
+                    </Grid>
+                </ScrollViewer>
+            </Grid>
         </Grid>
     </Grid>
 </Page>

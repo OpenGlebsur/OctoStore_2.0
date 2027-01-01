@@ -1,102 +1,109 @@
 ﻿using System;
-using System.IO;
-using System.Net.Http;
-using Windows.Management.Deployment;
-using Windows.Storage;
-using Windows.UI.Popups;
+using System.Linq;
+using System.Threading;
 using Windows.UI.Xaml;
 using Windows.UI.Xaml.Controls;
+using Windows.UI.Xaml.Input;
+using Windows.UI.Xaml.Navigation;
+using _OCTOSTORE_MODERN.Models;
+using _OCTOSTORE_MODERN.Services;
 
 namespace _OCTOSTORE_MODERN
 {
     public sealed partial class PDP : Page
     {
-        // URL di esempio per il download dell'appx (sostituisci con il link reale del tuo server)
-        private const string AppxDownloadUrl = "https://example.com";
-        private const string LocalFileName = "viber_temp_install.appx";
-
         public PDP()
         {
             this.InitializeComponent();
         }
 
-        /// <summary>
-        /// Gestisce il click sul pulsante "Install"
-        /// </summary>
-        private async void InstallButton_Click(object sender, RoutedEventArgs e)
+        protected override async void OnNavigatedTo(NavigationEventArgs e)
         {
-            // Disabilitiamo il pulsante per evitare click multipli durante l'operazione
-            var installButton = sender as Button;
-            if (installButton != null) installButton.IsEnabled = false;
+            base.OnNavigatedTo(e);
+
+            string appId = e.Parameter as string;
+            if (appId == null) return;
 
             try
             {
-                // FASE 1: Notifica inizio download
-                await ShowMessageAsync("Download iniziato. Il file verrà salvato nella cartella Immagini...");
+                var apps = await StoreApi.GetAppsAsync();
+                StoreApp app = apps.FirstOrDefault(a => a.Id == appId);
+                DataContext = app;
 
-                // FASE 2: Download del file nella cartella Pictures
-                StorageFolder picturesFolder = KnownFolders.PicturesLibrary;
-                StorageFile targetFile = await picturesFolder.CreateFileAsync(LocalFileName, CreationCollisionOption.ReplaceExisting);
-
-                using (HttpClient client = new HttpClient())
-                {
-                    HttpResponseMessage response = await client.GetAsync(AppxDownloadUrl, HttpCompletionOption.ResponseHeadersRead);
-                    response.EnsureSuccessStatusCode();
-
-                    using (var stream = await response.Content.ReadAsStreamAsync())
-                    using (var fileStream = await targetFile.OpenStreamForWriteAsync())
-                    {
-                        await stream.CopyToAsync(fileStream);
-                    }
-                }
-
-                // FASE 3: Notifica inizio installazione
-                await ShowMessageAsync("Download completato con successo. Avvio dell'installazione del pacchetto...");
-
-                // FASE 4: Installazione tramite PackageManager
-                PackageManager packageManager = new PackageManager();
-                Uri packageUri = new Uri(targetFile.Path);
-
-                // Avvia la distribuzione asincrona
-                var deploymentResult = await packageManager.AddPackageAsync(
-                    packageUri,
-                    null,
-                    DeploymentOptions.None
-                );
-
-                // Installazione riuscita
-                await ShowMessageAsync("Installazione completata con successo! L'applicazione è ora presente nel sistema.");
+                if (app == null)
+                    StatusText.Text = "App not found.";
             }
             catch (Exception ex)
             {
-                // Gestione errori (es. rete assente, certificato non valido, permessi mancanti)
-                await ShowMessageAsync($"Si è verificato un errore:\n{ex.Message}\n\nNota: Verifica che la Modalità Sviluppatore sia attiva nelle impostazioni di Windows.");
+                StatusText.Text = "Could not load app: " + ex.Message;
+            }
+        }
+
+        private void Back_Click(object sender, RoutedEventArgs e)
+        {
+            if (Frame.CanGoBack)
+                Frame.GoBack();
+            else
+                Frame.Navigate(typeof(MainPage));
+        }
+
+        private async void Install_Click(object sender, RoutedEventArgs e)
+        {
+            StoreApp app = DataContext as StoreApp;
+            if (app == null)
+            {
+                StatusText.Text = "No app selected.";
+                return;
+            }
+
+            InstallButton.IsEnabled = false;
+            ProgressBar.Visibility = Visibility.Visible;
+            ProgressBar.Value = 0;
+            StatusText.Text = "Starting download...";
+
+            var progress = new Progress<DownloadProgress>(delegate (DownloadProgress p)
+            {
+                ProgressBar.Value = p.Percent;
+                StatusText.Text = "Downloading " + p.Percent.ToString("0") + "%";
+            });
+
+            try
+            {
+                Windows.Storage.StorageFile file =
+                    await DownloadService.DownloadAsync(app, progress, CancellationToken.None);
+
+                StatusText.Text = "Download complete. Installing...";
+
+                await DownloadService.InstallAsync(file);
+
+                StatusText.Text = "Done. Follow any Windows installer prompts.";
+            }
+            catch (Exception ex)
+            {
+                StatusText.Text = "Install failed: " + ex.Message;
             }
             finally
             {
-                // Riabilitiamo il pulsante al termine di tutto il processo
-                if (installButton != null) installButton.IsEnabled = true;
+                InstallButton.IsEnabled = true;
+                ProgressBar.Visibility = Visibility.Collapsed;
             }
         }
 
-        /// <summary>
-        /// Gestisce il pulsante Indietro della barra di navigazione
-        /// </summary>
-        private void Back_Click(object sender, RoutedEventArgs e)
+        private void Nav_Tapped(object sender, TappedRoutedEventArgs e)
         {
-            if (this.Frame.CanGoBack)
+            TextBlock tb = sender as TextBlock;
+            if (tb == null) return;
+            string tag = tb.Tag as string;
+
+            if (tag == "Home")
             {
-                this.Frame.GoBack();
+                Frame.Navigate(typeof(MainPage));
+                Frame.BackStack.Clear();
             }
-        }
-
-        /// <summary>
-        /// Helper veloce per mostrare messaggi di dialogo a schermo
-        /// </summary>
-        private async System.Threading.Tasks.Task ShowMessageAsync(string message)
-        {
-            MessageDialog dialog = new MessageDialog(message);
-            await dialog.ShowAsync();
+            else if (tag == "TopCharts") Frame.Navigate(typeof(TopChartsPage));
+            else if (tag == "Categories") Frame.Navigate(typeof(CategoriesPage));
+            else if (tag == "Collections") Frame.Navigate(typeof(CollectionsPage));
+            else if (tag == "Account") Frame.Navigate(typeof(AccountPage));
         }
     }
 }
